@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v4.1.0
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.0.0...v4.1.0)
+
+### 🚀 Enhancements
+
+- **utils:** Add `reverseResolveAlias` util (#173) ([#23](https://github.com/Thirumurugan-12/pathe/pull/23))
+
 ## v4.0.0
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v3.0.0...v4.0.0)
