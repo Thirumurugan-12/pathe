@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v4.0.0
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v3.0.0...v4.0.0)
+
+### ⚠️ Breaking Changes
+
+- **join:** Preserve normalized unc paths (#196) ([#21](https://github.com/Thirumurugan-12/pathe/pull/21))
+
+### 🏡 Chore
+
+- Add additional tests for `extname` (#186) ([#20](https://github.com/Thirumurugan-12/pathe/pull/20))
+
 ## v3.0.0
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v2.0.0...v3.0.0)
