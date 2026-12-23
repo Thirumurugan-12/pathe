@@ -2,6 +2,18 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v2.0.0
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v1.1.3...v2.0.0)
+
+### ⚠️ Breaking Changes
+
+- Add `posix` and `win32` exports to match `node:path` (#193) ([#15](https://github.com/Thirumurugan-12/pathe/pull/15))
+
+### 🏡 Chore
+
+- **build:** Update exports (#164) ([#14](https://github.com/Thirumurugan-12/pathe/pull/14))
+
 ## v1.1.3
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v1.1.2...v1.1.3)
