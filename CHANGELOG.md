@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v3.0.0
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v2.0.0...v3.0.0)
+
+### ⚠️ Breaking Changes
+
+- Set `delimiter` to `;` in windows (#176) ([#18](https://github.com/Thirumurugan-12/pathe/pull/18))
+
 ## v2.0.0
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v1.1.3...v2.0.0)
