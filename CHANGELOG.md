@@ -2,6 +2,19 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v4.1.1
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.1.0...v4.1.1)
+
+### 🩹 Fixes
+
+- **format:** Allow calls with partial arguments (#198) ([#27](https://github.com/Thirumurugan-12/pathe/pull/27))
+
+### 🏡 Chore
+
+- Update readme ([#25](https://github.com/Thirumurugan-12/pathe/pull/25))
+- Update readme ([#26](https://github.com/Thirumurugan-12/pathe/pull/26))
+
 ## v4.1.0
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.0.0...v4.1.0)
