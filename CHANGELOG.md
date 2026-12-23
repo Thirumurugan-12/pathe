@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v4.1.2
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.1.1...v4.1.2)
+
+### 🩹 Fixes
+
+- **extname:** Handle inputs ending with dot (#203) ([#29](https://github.com/Thirumurugan-12/pathe/pull/29))
+
 ## v4.1.1
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.1.0...v4.1.1)
