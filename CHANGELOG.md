@@ -2,6 +2,26 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v1.1.3
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v1.1.2...v1.1.3)
+
+### 🩹 Fixes
+
+- **basename:** Ignore trailing seperator (#180) ([#10](https://github.com/Thirumurugan-12/pathe/pull/10))
+
+### 🏡 Chore
+
+- **deps:** Update codecov/codecov-action action to v4 (#161) ([#1](https://github.com/Thirumurugan-12/pathe/pull/1))
+- Fix typo (#163) ([#2](https://github.com/Thirumurugan-12/pathe/pull/2))
+- Lint ([#3](https://github.com/Thirumurugan-12/pathe/pull/3))
+- **deps:** Update codecov/codecov-action action to v5 (#188) ([#4](https://github.com/Thirumurugan-12/pathe/pull/4))
+- Add `type: module` to `package.json` (#190) ([#5](https://github.com/Thirumurugan-12/pathe/pull/5))
+- **docs:** Fix TS casing (#181) ([#6](https://github.com/Thirumurugan-12/pathe/pull/6))
+- Add jsdocs for `pathe/utils` (#170) ([#7](https://github.com/Thirumurugan-12/pathe/pull/7))
+- Update node to 22 lts ([#8](https://github.com/Thirumurugan-12/pathe/pull/8))
+- Include eslint.config ([#9](https://github.com/Thirumurugan-12/pathe/pull/9))
+
 ### [1.1.1](https://github.com/unjs/pathe/compare/v1.1.0...v1.1.1) (2023-06-01)
 
 
