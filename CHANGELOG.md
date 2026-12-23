@@ -2,6 +2,20 @@
 
 All notable changes to this project will be documented in this file. See [standard-version](https://github.com/conventional-changelog/standard-version) for commit guidelines.
 
+## v4.1.3
+
+[compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.1.2...v4.1.3)
+
+### 🩹 Fixes
+
+- **resolve:** Preserve UNC prefix (#245) (#246) ([#34](https://github.com/Thirumurugan-12/pathe/pull/34))
+
+### 🏡 Chore
+
+- Fix ci ([#31](https://github.com/Thirumurugan-12/pathe/pull/31))
+- Add note about browser support (#212) ([#32](https://github.com/Thirumurugan-12/pathe/pull/32))
+- **deps:** Update github-actions (major) (#230) ([#33](https://github.com/Thirumurugan-12/pathe/pull/33))
+
 ## v4.1.2
 
 [compare changes](https://github.com/Thirumurugan-12/pathe/compare/v4.1.1...v4.1.2)
